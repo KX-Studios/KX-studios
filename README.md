@@ -1,5 +1,6 @@
 ## Hi there 👋
-
+We are KX Studios, a Web Development team in South Africa
+A team of young bright minds whose goal is to elevate the digital presence of individuals, businesses & enterprises.
 <!--
 **KX-Studios/KX-studios** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
